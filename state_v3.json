@@ -1124,7 +1124,7 @@
     "2026-12-11T20:00:00+01:00::USD::fomc member waller speaks",
     "2026-12-08T15:30:00+01:00::USD::treasury sec bessent speaks"
   ],
-  "source_failures": 0,
+  "source_failures": 1,
   "last_source_alert": "2026-04-20T12:30:27.457449+02:00",
   "sent_weekly": {
     "2026-04-21": "2026-04-21T18:13:30.848537+02:00",
